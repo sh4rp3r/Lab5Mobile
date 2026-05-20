@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">Lab5Mobile</string>
+    <string name="search_label">Airport</string>
+    <string name="search_placeholder">Enter IATA code or airport name</string>
+    <string name="search_button">Search</string>
+    <string name="clear_search">Clear search</string>
+    <string name="favorite_add">Add to favorites</string>
+    <string name="favorite_remove">Remove from favorites</string>
+    <string name="suggestions_title">Suggestions</string>
+    <string name="results_title">Flights from %1$s</string>
+    <string name="favorites_title">Favorite flights</string>
+    <string name="empty_favorites">No favorite flights yet</string>
+    <string name="empty_airports">No airports found</string>
+    <string name="empty_flights">No flights found</string>
+    <string name="storage_error">Could not read data. Try again later.</string>
+    <string name="route_format">%1$s to %2$s</string>
+    <string name="flight_number_format">Flight %1$s</string>
+    <string name="airport_line_format">%1$s · %2$s</string>
+    <string name="departure_label">From</string>
+    <string name="arrival_label">To</string>
+    <string name="loading">Loading</string>
+</resources>

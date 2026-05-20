@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">Lab5Mobile</string>
+    <string name="search_label">Аэропорт</string>
+    <string name="search_placeholder">Введите код IATA или название аэропорта</string>
+    <string name="search_button">Найти</string>
+    <string name="clear_search">Очистить поиск</string>
+    <string name="favorite_add">Добавить в избранное</string>
+    <string name="favorite_remove">Удалить из избранного</string>
+    <string name="suggestions_title">Подсказки</string>
+    <string name="results_title">Рейсы из %1$s</string>
+    <string name="favorites_title">Избранные рейсы</string>
+    <string name="empty_favorites">Избранных рейсов пока нет</string>
+    <string name="empty_airports">Аэропорты не найдены</string>
+    <string name="empty_flights">Рейсы не найдены</string>
+    <string name="storage_error">Не удалось прочитать данные. Попробуйте позже.</string>
+    <string name="route_format">%1$s в %2$s</string>
+    <string name="flight_number_format">Рейс %1$s</string>
+    <string name="airport_line_format">%1$s · %2$s</string>
+    <string name="departure_label">Откуда</string>
+    <string name="arrival_label">Куда</string>
+    <string name="loading">Загрузка</string>
+</resources>
